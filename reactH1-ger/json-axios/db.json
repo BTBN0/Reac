@@ -1,0 +1,28 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "bat",
+      "password": "1234",
+      "name": "Batsuuri"
+    },
+    {
+      "id": "2",
+      "username": "dorj",
+      "password": "5678",
+      "name": "Dorjpalam"
+    },
+    {
+      "id": "47e5",
+      "username": "123",
+      "password": "1234",
+      "name": "123"
+    },
+    {
+      "id": "3105",
+      "username": "baysaa",
+      "password": "1234",
+      "name": "baysaa"
+    }
+  ]
+}

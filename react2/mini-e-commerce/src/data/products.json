@@ -1,0 +1,84 @@
+{
+  "Products": [
+    {
+      "id": "1",
+      "name": "Macbook Pro M4",
+      "price": "₮8,999,000",
+      "image": "https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/mbp-spacegray-select-202206?wid=904&hei=840&fmt=jpeg&qlt=90",
+      "new": "NEW",
+      "category": "laptop"
+    },
+    {
+      "id": "2",
+      "name": "iPhone 17 Pro Max",
+      "price": "₮4,975,000",
+      "image": "https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/iphone-15-pro-finish-select-202309-6-1inch-naturaltitanium?wid=5120&hei=2880",
+      "new": "NEW",
+      "category": "phone"
+    },
+    {
+      "id": "3",
+      "name": "Iphone 17 Pro",
+      "price": "₮4,000,000",
+      "image": "https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/iphone-15-pro-finish-select-202309-6-1inch-naturaltitanium?wid=5120&hei=2880",
+      "new": "NEW",
+      "category": "phone"
+    },
+    {
+      "id": "4",
+      "name": "Apple Watch Series 11",
+      "price": "₮1,999,000",
+      "image": "https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/watch-s9-gps-sport-loop-ocean-band?wid=2000&hei=2000",
+      "new": "NEW",
+      "category": "watch"
+    },
+    {
+      "id": "5",
+      "name": "AirPods Pro Gen3",
+      "price": "₮900,000",
+      "image": "https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/MQD83?wid=2000&hei=2000",
+      "new": "NEW",
+      "category": "audio"
+    },
+    {
+      "id": "6",
+      "name": "iPad Pro",
+      "price": "₮5,500,000",
+      "image": "https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/ipad-pro-finish-select-202212-12-9inch-space-gray-wifi?wid=2000&hei=2000",
+      "new": "NEW",
+      "category": "tablet"
+    },
+    {
+      "id": "7",
+      "name": "Macbook Air M3",
+      "price": "₮4,999,000",
+      "image": "https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/mba-spacegray-select-202206?wid=904&hei=840",
+      "new": "20% OFF",
+      "category": "laptop"
+    },
+    {
+      "id": "8",
+      "name": "iPhone 16 Pro Max",
+      "price": "₮4,500,000",
+      "image": "https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/iphone-15-pro-finish-select-202309-6-7inch-naturaltitanium?wid=5120&hei=2880",
+      "new": "20% OFF",
+      "category": "phone"
+    },
+    {
+      "id": "9",
+      "name": "Magic Keyboard",
+      "price": "₮1,099,000",
+      "image": "https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/MK2A3?wid=2000&hei=2000",
+      "new": "",
+      "category": "accessory"
+    },
+    {
+      "id": "10",
+      "name": "Apple Pencil Pro",
+      "price": "₮459,000",
+      "image": "https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/MU8F2?wid=2000&hei=2000",
+      "new": "",
+      "category": "accessory"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "bat",
+      "password": "1234",
+      "name": "Batsuuri"
+    },
+    {
+      "id": "bo4wwqvqv",
+      "username": "sad",
+      "password": "1234",
+      "name": "sad"
+    },
+    {
+      "id": "ku1gozgzl",
+      "username": "123",
+      "password": "1234",
+      "name": "123"
+    },
+    {
+      "id": "y2532ngu6",
+      "username": "1234",
+      "password": "1234",
+      "name": "1234"
+    },
+    {
+      "id": "l8t9q33xt",
+      "username": "12345",
+      "password": "1234",
+      "name": "12345"
+    },
+    {
+      "id": "x50ybj70k",
+      "username": "123",
+      "password": "1234",
+      "name": "123"
+    }
+  ]
+}

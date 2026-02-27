@@ -1,0 +1,9 @@
+{
+  "todos": [
+    {
+      "id": "1",
+      "text": "Redux todo хийх",
+      "done": false
+    }
+  ]
+}
